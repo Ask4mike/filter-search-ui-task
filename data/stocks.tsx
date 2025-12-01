@@ -1,0 +1,73 @@
+export interface Stock {
+  id: number
+  name: string
+  category: string
+  tags: string[]
+  status: 'active' | 'inactive'
+}
+
+export const MOCK_DATA: Stock[] = [
+  { id: 1, name: 'Apple Inc.', category: 'Technology', tags: ['AAPL', 'Tech Giant', 'Consumer Electronics'], status: 'active' },
+  { id: 2, name: 'Microsoft Corporation', category: 'Technology', tags: ['MSFT', 'Software', 'Cloud'], status: 'active' },
+  { id: 3, name: 'Amazon.com Inc.', category: 'E-commerce', tags: ['AMZN', 'Retail', 'Cloud'], status: 'active' },
+  { id: 4, name: 'Tesla Inc.', category: 'Automotive', tags: ['TSLA', 'EV', 'Clean Energy'], status: 'active' },
+  { id: 5, name: 'Alphabet Inc.', category: 'Technology', tags: ['GOOGL', 'Search', 'Advertising'], status: 'active' },
+  { id: 6, name: 'Meta Platforms', category: 'Technology', tags: ['META', 'Social Media', 'VR'], status: 'active' },
+  { id: 7, name: 'NVIDIA Corporation', category: 'Technology', tags: ['NVDA', 'Semiconductors', 'AI'], status: 'active' },
+  { id: 8, name: 'Berkshire Hathaway', category: 'Finance', tags: ['BRK.B', 'Conglomerate', 'Investment'], status: 'active' },
+  { id: 9, name: 'Johnson & Johnson', category: 'Healthcare', tags: ['JNJ', 'Pharma', 'Medical Devices'], status: 'active' },
+  { id: 10, name: 'Visa Inc.', category: 'Finance', tags: ['V', 'Payments', 'Fintech'], status: 'active' },
+  { id: 11, name: 'JPMorgan Chase', category: 'Finance', tags: ['JPM', 'Banking', 'Investment'], status: 'active' },
+  { id: 12, name: 'Walmart Inc.', category: 'Retail', tags: ['WMT', 'Discount Retail', 'Groceries'], status: 'active' },
+  { id: 13, name: 'Procter & Gamble', category: 'Consumer Goods', tags: ['PG', 'CPG', 'Household'], status: 'active' },
+  { id: 14, name: 'UnitedHealth Group', category: 'Healthcare', tags: ['UNH', 'Insurance', 'Health Services'], status: 'active' },
+  { id: 15, name: 'Mastercard Inc.', category: 'Finance', tags: ['MA', 'Payments', 'Credit Cards'], status: 'active' },
+  { id: 16, name: 'Home Depot', category: 'Retail', tags: ['HD', 'Home Improvement', 'DIY'], status: 'active' },
+  { id: 17, name: 'Chevron Corporation', category: 'Energy', tags: ['CVX', 'Oil & Gas', 'Energy'], status: 'inactive' },
+  { id: 18, name: 'Pfizer Inc.', category: 'Healthcare', tags: ['PFE', 'Pharma', 'Vaccines'], status: 'active' },
+  { id: 19, name: 'Coca-Cola Company', category: 'Consumer Goods', tags: ['KO', 'Beverages', 'Soft Drinks'], status: 'active' },
+  { id: 20, name: 'PepsiCo Inc.', category: 'Consumer Goods', tags: ['PEP', 'Beverages', 'Snacks'], status: 'active' },
+  { id: 21, name: 'Intel Corporation', category: 'Technology', tags: ['INTC', 'Semiconductors', 'Processors'], status: 'active' },
+  { id: 22, name: 'Cisco Systems', category: 'Technology', tags: ['CSCO', 'Networking', 'Infrastructure'], status: 'active' },
+  { id: 23, name: 'Verizon Communications', category: 'Telecommunications', tags: ['VZ', 'Wireless', '5G'], status: 'active' },
+  { id: 24, name: 'AT&T Inc.', category: 'Telecommunications', tags: ['T', 'Wireless', 'Media'], status: 'active' },
+  { id: 25, name: 'Adobe Inc.', category: 'Technology', tags: ['ADBE', 'Software', 'Creative Cloud'], status: 'active' },
+  { id: 26, name: 'Netflix Inc.', category: 'Entertainment', tags: ['NFLX', 'Streaming', 'Content'], status: 'active' },
+  { id: 27, name: 'Disney (Walt) Co.', category: 'Entertainment', tags: ['DIS', 'Media', 'Theme Parks'], status: 'active' },
+  { id: 28, name: 'Boeing Company', category: 'Aerospace', tags: ['BA', 'Aircraft', 'Defense'], status: 'inactive' },
+  { id: 29, name: 'McDonald\'s Corp', category: 'Food & Beverage', tags: ['MCD', 'Fast Food', 'Restaurants'], status: 'active' },
+  { id: 30, name: 'Nike Inc.', category: 'Consumer Goods', tags: ['NKE', 'Sportswear', 'Footwear'], status: 'active' },
+  { id: 31, name: 'Salesforce Inc.', category: 'Technology', tags: ['CRM', 'Cloud', 'SaaS'], status: 'active' },
+  { id: 32, name: 'Oracle Corporation', category: 'Technology', tags: ['ORCL', 'Database', 'Cloud'], status: 'active' },
+  { id: 33, name: 'Costco Wholesale', category: 'Retail', tags: ['COST', 'Warehouse', 'Membership'], status: 'active' },
+  { id: 34, name: 'Merck & Co.', category: 'Healthcare', tags: ['MRK', 'Pharma', 'Vaccines'], status: 'active' },
+  { id: 35, name: 'AbbVie Inc.', category: 'Healthcare', tags: ['ABBV', 'Biotech', 'Immunology'], status: 'active' },
+  { id: 36, name: 'Thermo Fisher Scientific', category: 'Healthcare', tags: ['TMO', 'Life Sciences', 'Lab Equipment'], status: 'active' },
+  { id: 37, name: 'Abbott Laboratories', category: 'Healthcare', tags: ['ABT', 'Medical Devices', 'Diagnostics'], status: 'active' },
+  { id: 38, name: 'Exxon Mobil', category: 'Energy', tags: ['XOM', 'Oil & Gas', 'Energy'], status: 'active' },
+  { id: 39, name: 'Ford Motor Company', category: 'Automotive', tags: ['F', 'Automobiles', 'EV'], status: 'active' },
+  { id: 40, name: 'General Motors', category: 'Automotive', tags: ['GM', 'Automobiles', 'EV'], status: 'active' },
+  { id: 41, name: 'Delta Air Lines', category: 'Transportation', tags: ['DAL', 'Airlines', 'Travel'], status: 'active' },
+  { id: 42, name: 'United Airlines', category: 'Transportation', tags: ['UAL', 'Airlines', 'Travel'], status: 'inactive' },
+  { id: 43, name: 'Bank of America', category: 'Finance', tags: ['BAC', 'Banking', 'Investment'], status: 'active' },
+  { id: 44, name: 'Wells Fargo', category: 'Finance', tags: ['WFC', 'Banking', 'Mortgage'], status: 'active' },
+  { id: 45, name: 'Goldman Sachs', category: 'Finance', tags: ['GS', 'Investment Banking', 'Trading'], status: 'active' },
+  { id: 46, name: 'Morgan Stanley', category: 'Finance', tags: ['MS', 'Investment Banking', 'Wealth'], status: 'active' },
+  { id: 47, name: 'Starbucks Corporation', category: 'Food & Beverage', tags: ['SBUX', 'Coffee', 'Cafes'], status: 'active' },
+  { id: 48, name: 'Target Corporation', category: 'Retail', tags: ['TGT', 'Discount Retail', 'Apparel'], status: 'active' },
+  { id: 49, name: 'Lowe\'s Companies', category: 'Retail', tags: ['LOW', 'Home Improvement', 'Hardware'], status: 'active' },
+  { id: 50, name: 'FedEx Corporation', category: 'Transportation', tags: ['FDX', 'Logistics', 'Shipping'], status: 'active' },
+  { id: 51, name: 'UPS Inc.', category: 'Transportation', tags: ['UPS', 'Logistics', 'Shipping'], status: 'active' },
+  { id: 52, name: 'Caterpillar Inc.', category: 'Industrial', tags: ['CAT', 'Heavy Equipment', 'Construction'], status: 'active' },
+  { id: 53, name: '3M Company', category: 'Industrial', tags: ['MMM', 'Conglomerate', 'Manufacturing'], status: 'active' },
+  { id: 54, name: 'Honeywell International', category: 'Industrial', tags: ['HON', 'Aerospace', 'Automation'], status: 'active' },
+  { id: 55, name: 'Lockheed Martin', category: 'Aerospace', tags: ['LMT', 'Defense', 'Aerospace'], status: 'active' },
+  { id: 56, name: 'Raytheon Technologies', category: 'Aerospace', tags: ['RTX', 'Defense', 'Aviation'], status: 'active' },
+  { id: 57, name: 'American Express', category: 'Finance', tags: ['AXP', 'Credit Cards', 'Payments'], status: 'active' },
+  { id: 58, name: 'PayPal Holdings', category: 'Finance', tags: ['PYPL', 'Fintech', 'Digital Payments'], status: 'active' },
+  { id: 59, name: 'Square Inc.', category: 'Finance', tags: ['SQ', 'Fintech', 'Payments'], status: 'active' },
+  { id: 60, name: 'Shopify Inc.', category: 'E-commerce', tags: ['SHOP', 'E-commerce Platform', 'SaaS'], status: 'active' },
+]
+
+export const CATEGORIES = [...new Set(MOCK_DATA.map(item => item.category))].sort()
+
